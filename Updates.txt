@@ -1,0 +1,24 @@
+v2.0.0 | Aujourd'hui | gold | 🌞
+Lancement officiel de SunTown V2
+Le serveur SunTown V2 est en ligne ! Nouveau launcher avec mise à jour automatique des mods.
+TAGS: launch,mod
+---
+v1.9.0 | Il y a 3 jours | green | 🏗️
+Un hôtel a été construit en centre-ville
+Grand hôtel de 5 étages avec chambres, réception et restaurant, buildé par Tremma.
+TAGS: build,world
+---
+v1.8.5 | Il y a 5 jours | blue | 📦
+Mods mis à jour — JourneyMap et Farmer's Delight
+Le launcher les réinstallera automatiquement au prochain lancement.
+TAGS: mod,fix
+---
+v1.8.0 | Il y a 1 semaine | orange | 🔤
+Build réalisé pour la police
+Commissariat complet : bureau du chef, cellules, salle d'interrogatoire et parking.
+TAGS: build,world
+---
+v1.7.2 | Il y a 2 semaines | red | ⚙️
+Optimisation serveur et correction de bugs
+Correction des lag spikes en spawn. Ajout d'Embeddium pour les performances client.
+TAGS: fix,mod

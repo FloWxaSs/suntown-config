@@ -1,0 +1,7 @@
+Bienvenue sur SunTown V2 ! Ce launcher installe et met à jour automatiquement tous les mods nécessaires. Clique sur Jouer, attends la mise à jour, et connecte-toi au serveur. Bonne aventure !
+
+[NEWS]
+- SunTown V2 est en ligne ! Nouveau map, nouveaux builds, nouveaux mods.
+- Le launcher met à jour vos mods automatiquement à chaque lancement.
+- Un hôtel vient d'être construit en centre-ville par Tremma.
+- Rejoignez le Discord pour suivre toutes les actualités du serveur.
